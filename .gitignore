@@ -1,0 +1,13 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+drive-data/
+*.log
+*.tsbuildinfo
+.DS_Store
+dist
+build
+coverage
+next-env.d.ts

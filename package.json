@@ -1,0 +1,31 @@
+{
+  "name": "filebox",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 8080",
+    "build": "next build",
+    "start": "next start -p 8080"
+  },
+  "dependencies": {
+    "next": "^15.3.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "next-auth": "^4.24.11",
+    "bcryptjs": "^2.4.3",
+    "pg": "^8.13.1",
+    "archiver": "^7.0.1",
+    "sharp": "^0.33.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.1",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/bcryptjs": "^2.4.6",
+    "@types/pg": "^8.11.11",
+    "@types/archiver": "^6.0.3",
+    "typescript": "^5.8.3",
+    "tailwindcss": "^4.1.4",
+    "@tailwindcss/postcss": "^4.1.4"
+  }
+}
